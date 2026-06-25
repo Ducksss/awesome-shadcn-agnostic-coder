@@ -36,6 +36,7 @@
 
 ## Libs and Components
 - [shadcn-table-v2](https://github.com/sadmann7/shadcn-table-v2) - Shadcn table component with server-side sorting, filtering, and paginationPrisma..
+- [Payload Components](https://www.payload-components.xyz/) - MIT registry and CLI for installing wired Payload CMS blocks into Payload v3 and Next.js projects.
 - [DOB picker](https://gist.github.com/tanishqsh/6e5284b36c29c0e2effc6e187c8f911a) - Styled year/month dropdown in the calendar 
 - [Fancy Multi Select](https://craft.mxkaske.dev/post/fancy-multi-select) - The Multi Select Component is inspired by campsite.design's and cal.com's settings forms. 
 
